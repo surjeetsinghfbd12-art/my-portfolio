@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dr VSEC Farrukhabad — Demo School Website</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f8ff;color:#17233d}
+.demo{text-align:center;background:#fff1b8;color:#5a4700;padding:8px;font-size:13px}
+header{color:#fff;background:linear-gradient(135deg,#061d63,#0b4fa8 55%,#c89b27);padding:22px 7% 90px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px}
+.logo-mark{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;
+background:linear-gradient(145deg,#ffd86b,#b98512);color:#071d5c;border:3px solid #fff;font-weight:900}
+nav a{color:white;text-decoration:none;margin-left:18px}
+.hero{max-width:850px;margin:90px auto 0;text-align:center}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.5);padding:8px 16px;border-radius:30px}
+h1{font-size:clamp(44px,8vw,78px);margin:18px 0 12px}
+.hero p{font-size:20px;opacity:.95}
+.btn{display:inline-block;margin-top:27px;padding:14px 24px;background:#f6c94a;
+color:#10265f;text-decoration:none;border-radius:9px;font-weight:800}
+section{max-width:1150px;margin:auto;padding:70px 7%}
+h2{text-align:center;font-size:38px;margin-bottom:30px;color:#092b72}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;padding:28px;border-radius:18px;box-shadow:0 10px 28px rgba(9,43,114,.10);
+border-top:4px solid #d3a52c}
+.card h3{color:#0b4fa8;margin-bottom:10px}.card p{color:#637087}
+.admission{background:linear-gradient(135deg,#e9f1ff,#fff8dc);border-radius:22px;
+padding:40px;text-align:center}
+.admission strong{font-size:32px;color:#b07d0a;display:block;margin:10px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+footer{background:#071d5c;color:white;text-align:center;padding:28px}
+@media(max-width:700px){nav a{font-size:13px;margin-left:8px}.contact{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo">DEMO WEBSITE — Verify the school's official name, logo, phone number, dates and staff details before publishing.</div>
+
+<header>
+<nav>
+<div class="logo"><div class="logo-mark">V</div><span>DR VSEC FARRUKHABAD</span></div>
+<div><a href="#about">About</a><a href="#admission">Admissions</a><a href="#teachers">Teachers</a><a href="#contact">Contact</a></div>
+</nav>
+<div class="hero">
+<span class="tag">Chandpur • Farrukhabad</span>
+<h1>Learn. Lead. Shine.</h1>
+<p>A blue-and-gold school website concept for Dr VSEC Farrukhabad.</p>
+<a class="btn" href="#admission">Admissions Open</a>
+</div>
+</header>
+
+<section id="about">
+<h2>Welcome</h2>
+<div class="grid">
+<div class="card"><h3>Classes</h3><p>Classes 1 to 12</p></div>
+<div class="card"><h3>Location</h3><p>Chandpur, Farrukhabad</p></div>
+<div class="card"><h3>School Community</h3><p>A place for learning, activities and student development.</p></div>
+</div>
+</section>
+
+<section id="admission">
+<div class="admission">
+<h2>Admissions Open</h2>
+<strong>From 2 September</strong>
+<p>Admissions information for Classes 1–12. Please contact the school to confirm eligibility, documents, fees and the exact admission schedule.</p>
+<a class="btn" href="#contact">Enquire Now</a>
+</div>
+</section>
+
+<section id="teachers">
+<h2>Our Teachers</h2>
+<div class="card" style="text-align:center">
+<h3>Teacher Directory</h3>
+<p style="margin-top:10px">Teacher names have not been supplied, so no names are invented here. Add the verified teacher names and subjects in this section.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="contact">
+<div class="card"><h3>School Location</h3><p>Chandpur, Farrukhabad</p></div>
+<div class="card"><h3>Phone</h3><p>8833837727</p><a class="btn" href="tel:8833837727">Call</a></div>
+</div>
+</section>
+
+<footer>© 2026 Dr VSEC Farrukhabad — Demo website</footer>
+</body>
+</html>
